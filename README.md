@@ -20,12 +20,13 @@
 
 ## 🔭 当前在做
 
-| 方向 | 内容 | 状态 |
-| :--- | :--- | :---: |
-| 🤖 AI 应用开发 | 12 周 Python Agent 计划：工具调用、流式、审批、RAG、MCP | 🔄 |
-| 📚 学习工作台 | 思维导图、双份笔记、Notebook 代码区、全站索引 | ✅ |
-| 🚙 车联网模拟 | 模拟 T-Box 经 MQTT 上报，Vue 3 车机界面，远程控制 | 🔄 |
-| 🍳 做饭仓库 | 实测配方平铺入库，攒够 10 道发版 | 🔄 |
+<table width="100%">
+<tr><th align="left" width="22%">方向</th><th align="left">内容</th><th align="center" width="10%">状态</th></tr>
+<tr><td>🤖 AI 应用开发</td><td>12 周 Python Agent 计划：工具调用、流式、审批、RAG、MCP</td><td align="center">🔄</td></tr>
+<tr><td>📚 学习工作台</td><td>思维导图、双份笔记、Notebook 代码区、全站索引</td><td align="center">✅</td></tr>
+<tr><td>🚙 车联网模拟</td><td>模拟 T-Box 经 MQTT 上报，Vue 3 车机界面，远程控制</td><td align="center">🔄</td></tr>
+<tr><td>🍳 做饭仓库</td><td>实测配方平铺入库，攒够 10 道发版</td><td align="center">🔄</td></tr>
+</table>
 
 ---
 
@@ -140,13 +141,13 @@
 
 ## 🌿 生活
 
-| | |
-| :--- | :--- |
-| 🎧 **听歌** | 写代码时挂着 Spotify，歌单跟着心情走 |
-| 📖 **阅读** | 《Python 编程：从入门到实践》、FastAPI 官方文档，边读边记笔记 |
-| 🍵 **喝茶** | 工位常备一杯茶，提神也静心 |
-| ☕ **喝咖啡** | 赶进度的时候靠咖啡续命 |
-| 🍳 **下厨** | 配方实测入库，见上面的做饭仓库 |
+<table width="100%">
+<tr><td width="18%">🎧 <b>听歌</b></td><td>写代码时挂着 Spotify，歌单跟着心情走</td></tr>
+<tr><td>📖 <b>阅读</b></td><td>《Python 编程：从入门到实践》、FastAPI 官方文档，边读边记笔记</td></tr>
+<tr><td>🍵 <b>喝茶</b></td><td>工位常备一杯茶，提神也静心</td></tr>
+<tr><td>☕ <b>喝咖啡</b></td><td>赶进度的时候靠咖啡续命</td></tr>
+<tr><td>🍳 <b>下厨</b></td><td>配方实测入库，见上面的做饭仓库</td></tr>
+</table>
 
 ![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
 ![Reading](https://img.shields.io/badge/Reading-8B4513?style=for-the-badge&logo=bookstack&logoColor=white)
