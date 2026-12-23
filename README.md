@@ -90,31 +90,21 @@
 
 ## 🚀 我的仓库
 
-### 🤖 [agent-starter](https://github.com/code-chenxi/agent-starter)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![tests](https://img.shields.io/badge/tests-1192%20passed-brightgreen?style=flat-square)
-
-12 周 Python Agent 应用开发：一个 FastAPI 项目逐周演进，含工具调用、流式输出、人工审批、持久化、本地 RAG、MCP 与评测集；123 项学习清单双份材料。
-
-📚 [学习工作台](https://code-chenxi.github.io/agent-starter/) · 🗺️ [思维导图](https://code-chenxi.github.io/agent-starter/mindmap/) · 🧪 [代码运行区](https://code-chenxi.github.io/agent-starter/code/)
-
-### 🚙 [vehicle-telematics-sim](https://github.com/code-chenxi/vehicle-telematics-sim)
-
-![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-
-模拟车联网平台：Vue 3 车机界面看状态与轨迹，MQTT 遥测上报与远程控制，后续接 Agent 自然语言控车。
-
-🌐 [在线预览](https://code-chenxi.github.io/vehicle-telematics-sim/)
-
-### 🍳 [chenxi-kitchen](https://github.com/code-chenxi/chenxi-kitchen)
-
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-
-做饭仓库：家里实测过的配方才入库，平铺 + 标签分类，带口味记录与修正版比例。
+<table width="100%">
+<tr><th width="220">仓库</th><th width="1000">简介</th></tr>
+<tr>
+<td><b>🤖 <a href="https://github.com/code-chenxi/agent-starter">agent-starter</a></b></td>
+<td>12 周 Python Agent 应用开发：FastAPI 项目逐周演进，含工具调用、流式输出、人工审批、持久化、本地 RAG、MCP 与评测集；123 项学习清单双份材料。<br><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/tests-1192%20passed-brightgreen?style=flat-square"><br>📚 <a href="https://code-chenxi.github.io/agent-starter/">学习工作台</a> · 🗺️ <a href="https://code-chenxi.github.io/agent-starter/mindmap/">思维导图</a> · 🧪 <a href="https://code-chenxi.github.io/agent-starter/code/">代码运行区</a></td>
+</tr>
+<tr>
+<td><b>🚙 <a href="https://github.com/code-chenxi/vehicle-telematics-sim">vehicle-telematics-sim</a></b></td>
+<td>模拟车联网平台：Vue 3 车机界面看状态与轨迹，MQTT 遥测上报与远程控制，后续接 Agent 自然语言控车。<br><img src="https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white"><br>🌐 <a href="https://code-chenxi.github.io/vehicle-telematics-sim/">在线预览</a></td>
+</tr>
+<tr>
+<td><b>🍳 <a href="https://github.com/code-chenxi/chenxi-kitchen">chenxi-kitchen</a></b></td>
+<td>做饭仓库：家里实测过的配方才入库，平铺 + 标签分类，带口味记录与修正版比例。<br><img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white"><br>📖 <a href="https://github.com/code-chenxi/chenxi-kitchen">仓库主页</a></td>
+</tr>
+</table>
 
 ---
 
