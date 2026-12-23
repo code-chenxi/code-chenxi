@@ -65,7 +65,7 @@
 
 ---
 
-## 🚀 主项目
+## 🚀 我的仓库
 
 ### 🤖 [agent-starter](https://github.com/code-chenxi/agent-starter)
 
@@ -82,6 +82,13 @@
 ### 🍳 [chenxi-kitchen](https://github.com/code-chenxi/chenxi-kitchen)
 
 做饭仓库：家里实测过的配方才入库，平铺 + 标签分类，带口味记录与修正版比例。
+
+### 📦 其他仓库
+
+| 仓库 | 简介 |
+| :--- | :--- |
+| ☕ [MyBatis3](https://github.com/code-chenxi/MyBatis3) | MyBatis 3 框架学习资料与个人笔记整理 |
+| 📐 [study-note](https://github.com/code-chenxi/study-note) | 数据结构学习笔记（C 语言） |
 
 ---
 
@@ -102,11 +109,16 @@
 
 ---
 
-## 🔥 贡献热力图
+<details>
+<summary>🔥 贡献热力图（点击展开）</summary>
+
+<br>
 
 <div align="center">
   <img src="https://ghchart.rshah.org/code-chenxi" alt="code-chenxi 的 GitHub 贡献热力图" width="760">
 </div>
+
+</details>
 
 ---
 
