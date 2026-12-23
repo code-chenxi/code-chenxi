@@ -108,7 +108,7 @@
 ## 🚀 我的仓库
 
 <table width="100%">
-<tr><th width="220">仓库</th><th width="1000">简介</th></tr>
+<tr><th width="340">仓库</th><th width="1000">简介</th></tr>
 <tr>
 <td><b>🤖 <a href="https://github.com/code-chenxi/agent-starter">agent-starter</a></b></td>
 <td>12 周 Python Agent 应用开发：FastAPI 项目逐周演进，含工具调用、流式输出、人工审批、持久化、本地 RAG、MCP 与评测集；123 项学习清单双份材料。<br><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/tests-1192%20passed-brightgreen?style=flat-square"><br>📚 <a href="https://code-chenxi.github.io/agent-starter/">学习工作台</a> · 🗺️ <a href="https://code-chenxi.github.io/agent-starter/mindmap/">思维导图</a> · 🧪 <a href="https://code-chenxi.github.io/agent-starter/code/">代码运行区</a></td>
