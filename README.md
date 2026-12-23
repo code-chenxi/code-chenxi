@@ -9,7 +9,6 @@
 - 🌱 正在学：Python / FastAPI / Agent 应用开发，按 12 周计划推进
 - 🔭 正在做：模拟车联网平台（T-Box 模拟上报、MQTT、车机界面、远程控制）
 - 🍳 业余爱好：下厨，配方都记在自己的仓库里，实测过才算数
-- 📝 博客：[codechenxi.top](https://codechenxi.top)
 
 ## 🛠️ 技术栈
 
@@ -43,5 +42,4 @@
 
 ## 📫 找到我
 
-- 🌐 博客：[codechenxi.top](https://codechenxi.top)
 - 🐙 GitHub：[@code-chenxi](https://github.com/code-chenxi)
