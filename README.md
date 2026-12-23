@@ -135,6 +135,23 @@
 
 ---
 
+## 🌿 生活
+
+| | |
+| :--- | :--- |
+| 🎧 **听歌** | 写代码时挂着 Spotify，歌单跟着心情走 |
+| 📖 **阅读** | 《Python 编程：从入门到实践》、FastAPI 官方文档，边读边记笔记 |
+| 🍵 **喝茶** | 工位常备一杯茶，提神也静心 |
+| ☕ **喝咖啡** | 赶进度的时候靠咖啡续命 |
+| 🍳 **下厨** | 配方实测入库，见上面的做饭仓库 |
+
+![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
+![Reading](https://img.shields.io/badge/Reading-8B4513?style=for-the-badge&logo=bookstack&logoColor=white)
+![Tea](https://img.shields.io/badge/Tea-4C9A2A?style=for-the-badge&logo=leaflet&logoColor=white)
+![Coffee](https://img.shields.io/badge/Coffee-6F4E37?style=for-the-badge&logo=coffeescript&logoColor=white)
+
+---
+
 ## 🔥 贡献热力图
 
 <div align="center">
