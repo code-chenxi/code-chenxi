@@ -36,32 +36,51 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**后端 / 前端**
+**后端**
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+**前端**
+
 ![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **数据 / 工具与协议**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### 📊 熟练度（自评）
 
 | 技术 | 熟练度 |
 | :--- | :--- |
-| Java / Spring Boot | `████████░░` 80% |
-| MySQL / PostgreSQL | `███████░░░` 70% |
-| Redis / MQTT / Docker | `██████░░░░` 60% |
-| Vue 3 / TypeScript | `█████░░░░░` 50% |
-| Python / FastAPI 🌱 | `█████░░░░░` 50% 学习中 |
+| ☕ Java / Spring Boot | ![80%](https://geps.dev/progress/80?dangerColor=ED8B00&warningColor=ED8B00&successColor=ED8B00) |
+| 🐘 MySQL / PostgreSQL | ![70%](https://geps.dev/progress/70?dangerColor=4169E1&warningColor=4169E1&successColor=4169E1) |
+| ⚡ Redis / MQTT / Docker | ![60%](https://geps.dev/progress/60?dangerColor=DC382D&warningColor=DC382D&successColor=DC382D) |
+| 🖖 Vue 3 / TypeScript | ![50%](https://geps.dev/progress/50?dangerColor=4FC08D&warningColor=4FC08D&successColor=4FC08D) |
+| 🐍 Python / FastAPI 🌱 学习中 | ![50%](https://geps.dev/progress/50?dangerColor=3776AB&warningColor=3776AB&successColor=3776AB) |
+
+### 📈 GitHub 数据
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=code-chenxi&show_icons=true&hide_border=true&theme=default&locale=cn" alt="code-chenxi 的 GitHub 统计" height="165">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-chenxi&layout=compact&hide_border=true&theme=default&locale=cn" alt="code-chenxi 的语言占比" height="165">
+
+</div>
 
 ---
 
@@ -69,11 +88,19 @@
 
 ### 🤖 [agent-starter](https://github.com/code-chenxi/agent-starter)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![tests](https://img.shields.io/badge/tests-1192%20passed-brightgreen?style=flat-square)
+
 12 周 Python Agent 应用开发：一个 FastAPI 项目逐周演进，含工具调用、流式输出、人工审批、持久化、本地 RAG、MCP 与评测集；123 项学习清单双份材料。
 
 📚 [学习工作台](https://code-chenxi.github.io/agent-starter/) · 🗺️ [思维导图](https://code-chenxi.github.io/agent-starter/mindmap/) · 🧪 [代码运行区](https://code-chenxi.github.io/agent-starter/code/)
 
 ### 🚙 [vehicle-telematics-sim](https://github.com/code-chenxi/vehicle-telematics-sim)
+
+![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
 
 模拟车联网平台：Vue 3 车机界面看状态与轨迹，MQTT 遥测上报与远程控制，后续接 Agent 自然语言控车。
 
@@ -81,24 +108,30 @@
 
 ### 🍳 [chenxi-kitchen](https://github.com/code-chenxi/chenxi-kitchen)
 
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+
 做饭仓库：家里实测过的配方才入库，平铺 + 标签分类，带口味记录与修正版比例。
 
 ---
 
 ## 🗺️ 学习路线
 
-**AI 应用开发**
+**🤖 AI 应用开发（12 周计划）**
 
 - [x] 第 1 周：FastAPI 基础与项目骨架
+- [x] 学习材料与工作台：123 项清单、思维导图、双份笔记、代码运行区
 - [ ] 阶段 0 前置：装饰器 → Pydantic → async/await
-- [ ] 阶段 1–2：FastAPI 核心 + Agent 应用
+- [ ] 阶段 1：FastAPI 核心（路由、依赖注入、中间件、鉴权）
+- [ ] 阶段 2：Agent 应用（工具调用、流式、审批、RAG、MCP）
 - [ ] 阶段 3–4：工程化与部署，除夕前学完 123 项
 
-**车联网**
+**🚗 车联网**
 
 - [x] 车机界面 + 模拟数据展示
-- [ ] MQTT 上报链路与远程控制闭环
-- [ ] Agent 自然语言控车，ESP32 硬件模拟 T-Box
+- [ ] MQTT 上报链路：模拟 T-Box → 云端接入
+- [ ] 远程控制闭环：下发、回执、超时与重试
+- [ ] Agent 自然语言控车
+- [ ] ESP32 硬件模拟 T-Box（GPS + 温湿度 + 继电器）
 
 ---
 
