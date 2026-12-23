@@ -144,6 +144,14 @@
 
 ---
 
+## 🔥 贡献热力图
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/code-chenxi" alt="code-chenxi 的 GitHub 贡献热力图" width="100%">
+</p>
+
+---
+
 ## 📫 找到我
 
 - 🐙 GitHub：[@code-chenxi](https://github.com/code-chenxi)
