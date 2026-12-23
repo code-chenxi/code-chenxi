@@ -65,13 +65,16 @@
 
 ### 📊 熟练度（自评）
 
-| 技术 | 熟练度 |
-| :--- | :--- |
-| ☕ Java / Spring Boot | ![80%](https://geps.dev/progress/80?dangerColor=ED8B00&warningColor=ED8B00&successColor=ED8B00) |
-| 🐘 MySQL / PostgreSQL | ![70%](https://geps.dev/progress/70?dangerColor=4169E1&warningColor=4169E1&successColor=4169E1) |
-| ⚡ Redis / MQTT / Docker | ![60%](https://geps.dev/progress/60?dangerColor=DC382D&warningColor=DC382D&successColor=DC382D) |
-| 🖖 Vue 3 / TypeScript | ![50%](https://geps.dev/progress/50?dangerColor=4FC08D&warningColor=4FC08D&successColor=4FC08D) |
-| 🐍 Python / FastAPI 🌱 学习中 | ![50%](https://geps.dev/progress/50?dangerColor=3776AB&warningColor=3776AB&successColor=3776AB) |
+<table width="100%">
+<thead><tr><th align="left" width="35%">技术</th><th align="left" width="65%">熟练度</th></tr></thead>
+<tbody>
+<tr><td>☕ Java / Spring Boot</td><td><img src="https://geps.dev/progress/80?dangerColor=ED8B00&warningColor=ED8B00&successColor=ED8B00" alt="80%" width="100%"></td></tr>
+<tr><td>🐘 MySQL / PostgreSQL</td><td><img src="https://geps.dev/progress/70?dangerColor=4169E1&warningColor=4169E1&successColor=4169E1" alt="70%" width="100%"></td></tr>
+<tr><td>⚡ Redis / MQTT / Docker</td><td><img src="https://geps.dev/progress/60?dangerColor=DC382D&warningColor=DC382D&successColor=DC382D" alt="60%" width="100%"></td></tr>
+<tr><td>🖖 Vue 3 / TypeScript</td><td><img src="https://geps.dev/progress/50?dangerColor=4FC08D&warningColor=4FC08D&successColor=4FC08D" alt="50%" width="100%"></td></tr>
+<tr><td>🐍 Python / FastAPI 🌱 学习中</td><td><img src="https://geps.dev/progress/50?dangerColor=3776AB&warningColor=3776AB&successColor=3776AB" alt="50%" width="100%"></td></tr>
+</tbody>
+</table>
 
 ### 📈 GitHub 数据
 
