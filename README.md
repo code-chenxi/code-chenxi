@@ -21,7 +21,7 @@
 ## 🔭 当前在做
 
 <table width="100%">
-<tr><th align="left" width="22%">方向</th><th align="left">内容</th><th align="center" width="10%">状态</th></tr>
+<tr><th align="left" width="22%">方向</th><th align="left" width="1000">内容</th><th align="center" width="10%">状态</th></tr>
 <tr><td>🤖 AI 应用开发</td><td>12 周 Python Agent 计划：工具调用、流式、审批、RAG、MCP</td><td align="center">🔄</td></tr>
 <tr><td>📚 学习工作台</td><td>思维导图、双份笔记、Notebook 代码区、全站索引</td><td align="center">✅</td></tr>
 <tr><td>🚙 车联网模拟</td><td>模拟 T-Box 经 MQTT 上报，Vue 3 车机界面，远程控制</td><td align="center">🔄</td></tr>
@@ -69,11 +69,11 @@
 <table width="100%">
 <thead><tr><th align="left" width="35%">技术</th><th align="left" width="65%">熟练度</th></tr></thead>
 <tbody>
-<tr><td>☕ Java / Spring Boot</td><td><img src="https://geps.dev/progress/80?dangerColor=ED8B00&warningColor=ED8B00&successColor=ED8B00" alt="80%" width="100%"></td></tr>
-<tr><td>🐘 MySQL / PostgreSQL</td><td><img src="https://geps.dev/progress/70?dangerColor=4169E1&warningColor=4169E1&successColor=4169E1" alt="70%" width="100%"></td></tr>
-<tr><td>⚡ Redis / MQTT / Docker</td><td><img src="https://geps.dev/progress/60?dangerColor=DC382D&warningColor=DC382D&successColor=DC382D" alt="60%" width="100%"></td></tr>
-<tr><td>🖖 Vue 3 / TypeScript</td><td><img src="https://geps.dev/progress/50?dangerColor=4FC08D&warningColor=4FC08D&successColor=4FC08D" alt="50%" width="100%"></td></tr>
-<tr><td>🐍 Python / FastAPI 🌱 学习中</td><td><img src="https://geps.dev/progress/50?dangerColor=3776AB&warningColor=3776AB&successColor=3776AB" alt="50%" width="100%"></td></tr>
+<tr><td>☕ Java / Spring Boot</td><td><img src="https://geps.dev/progress/80?dangerColor=ED8B00&warningColor=ED8B00&successColor=ED8B00" alt="80%" width="800"></td></tr>
+<tr><td>🐘 MySQL / PostgreSQL</td><td><img src="https://geps.dev/progress/70?dangerColor=4169E1&warningColor=4169E1&successColor=4169E1" alt="70%" width="800"></td></tr>
+<tr><td>⚡ Redis / MQTT / Docker</td><td><img src="https://geps.dev/progress/60?dangerColor=DC382D&warningColor=DC382D&successColor=DC382D" alt="60%" width="800"></td></tr>
+<tr><td>🖖 Vue 3 / TypeScript</td><td><img src="https://geps.dev/progress/50?dangerColor=4FC08D&warningColor=4FC08D&successColor=4FC08D" alt="50%" width="800"></td></tr>
+<tr><td>🐍 Python / FastAPI 🌱 学习中</td><td><img src="https://geps.dev/progress/50?dangerColor=3776AB&warningColor=3776AB&successColor=3776AB" alt="50%" width="800"></td></tr>
 </tbody>
 </table>
 
@@ -142,7 +142,7 @@
 ## 🌿 生活
 
 <table width="100%">
-<tr><td width="18%">🎧 <b>听歌</b></td><td>写代码时挂着 Spotify，歌单跟着心情走</td></tr>
+<tr><td width="18%">🎧 <b>听歌</b></td><td width="1000">写代码时挂着 Spotify，歌单跟着心情走</td></tr>
 <tr><td>📖 <b>阅读</b></td><td>《Python 编程：从入门到实践》、FastAPI 官方文档，边读边记笔记</td></tr>
 <tr><td>🍵 <b>喝茶</b></td><td>工位常备一杯茶，提神也静心</td></tr>
 <tr><td>☕ <b>喝咖啡</b></td><td>赶进度的时候靠咖啡续命</td></tr>
