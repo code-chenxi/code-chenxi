@@ -10,6 +10,23 @@
 
 ---
 
+## 🌿 生活
+
+<table width="100%">
+<tr><td width="18%">🎧 <b>听歌</b></td><td width="1000">写代码时挂着 Spotify，歌单跟着心情走</td></tr>
+<tr><td>📖 <b>阅读</b></td><td>《Python 编程：从入门到实践》、FastAPI 官方文档，边读边记笔记</td></tr>
+<tr><td>🍵 <b>喝茶</b></td><td>工位常备一杯茶，提神也静心</td></tr>
+<tr><td>☕ <b>喝咖啡</b></td><td>赶进度的时候靠咖啡续命</td></tr>
+<tr><td>🍳 <b>下厨</b></td><td>配方实测入库，见上面的做饭仓库</td></tr>
+</table>
+
+![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
+![Reading](https://img.shields.io/badge/Reading-8B4513?style=for-the-badge&logo=bookstack&logoColor=white)
+![Tea](https://img.shields.io/badge/Tea-4C9A2A?style=for-the-badge&logo=leaflet&logoColor=white)
+![Coffee](https://img.shields.io/badge/Coffee-6F4E37?style=for-the-badge&logo=coffeescript&logoColor=white)
+
+---
+
 ## 🧑‍💻 关于我
 
 - 💼 **现在做**：Java 后端开发，熟悉 Spring 生态、关系型数据库与缓存
@@ -129,22 +146,6 @@
 
 ---
 
-## 🌿 生活
-
-<table width="100%">
-<tr><td width="18%">🎧 <b>听歌</b></td><td width="1000">写代码时挂着 Spotify，歌单跟着心情走</td></tr>
-<tr><td>📖 <b>阅读</b></td><td>《Python 编程：从入门到实践》、FastAPI 官方文档，边读边记笔记</td></tr>
-<tr><td>🍵 <b>喝茶</b></td><td>工位常备一杯茶，提神也静心</td></tr>
-<tr><td>☕ <b>喝咖啡</b></td><td>赶进度的时候靠咖啡续命</td></tr>
-<tr><td>🍳 <b>下厨</b></td><td>配方实测入库，见上面的做饭仓库</td></tr>
-</table>
-
-![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
-![Reading](https://img.shields.io/badge/Reading-8B4513?style=for-the-badge&logo=bookstack&logoColor=white)
-![Tea](https://img.shields.io/badge/Tea-4C9A2A?style=for-the-badge&logo=leaflet&logoColor=white)
-![Coffee](https://img.shields.io/badge/Coffee-6F4E37?style=for-the-badge&logo=coffeescript&logoColor=white)
-
----
 
 ## 🔥 贡献热力图
 
