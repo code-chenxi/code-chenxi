@@ -109,16 +109,11 @@
 
 ---
 
-<details>
-<summary>🔥 贡献热力图（点击展开）</summary>
-
-<br>
+## 🔥 贡献热力图
 
 <div align="center">
   <img src="https://ghchart.rshah.org/code-chenxi" alt="code-chenxi 的 GitHub 贡献热力图" width="760">
 </div>
-
-</details>
 
 ---
 
